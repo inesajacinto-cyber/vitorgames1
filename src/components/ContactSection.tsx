@@ -10,7 +10,7 @@ export function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
-  const studioEmail = 'contato@vitorgames.com.br';
+  const studioEmail = 'caradepao2@gmail.com';
 
   const handleCopyEmail = async () => {
     try {
