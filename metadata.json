@@ -1,0 +1,6 @@
+{
+  "name": "VitorGames — Estúdio Independente de Jogos",
+  "description": "Site oficial da VitorGames. Conheça nossos jogos publicados, incluindo Spider Hero: New York Adventure, processos de criação e canais de contato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
